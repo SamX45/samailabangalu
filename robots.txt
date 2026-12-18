@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samx45.github.io/samailabangalu/sitemap.xml

@@ -28,3 +28,13 @@ PUBLISHING
 FEEDBACK PAGE
   Delete a comment: Supabase > Table Editor > feedback > tick the row > Delete.
   Change the 5-second speed: in assets/css/style.css change 5s in .qs-bar i.run.
+
+SEO (added Dec 2026)
+  sitemap.xml and robots.txt          submit sitemap.xml in Google Search Console
+  Each page has its own title, description, canonical link and social preview tags (WhatsApp, LinkedIn, Facebook).
+  assets/img/og-image.png             the 1200x630 preview image shown when a link is shared
+  assets/img/cs/                      the case-study images (compressed WebP, loaded as you scroll)
+  index.html                          structured data (JSON-LD) describing you, with your social profiles
+  If you ever change the site address, replace https://samx45.github.io/samailabangalu/ in every HTML file and in sitemap.xml and robots.txt.
+
+ABOUT PAGE: a profile card (assets/css/style.css, section "ABOUT: PROFILE CARD"). Tap the photo to switch hoodies. Social links (LinkedIn, Instagram, Facebook, YouTube, TikTok) are in every footer and on the Contact page.

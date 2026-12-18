@@ -78,3 +78,6 @@ const m=Math.hypot(a.x-mx,a.y-my);if(m<150){x.strokeStyle=`rgba(255,255,255,${.3
 x.fillStyle=`rgba(${G},.8)`;x.beginPath();x.arc(a.x,a.y,a.r,0,6.283);x.fill()}}
 function loop(){T++;if(!document.hidden)draw();still||requestAnimationFrame(loop)}
 size();still?draw():loop()})();
+
+/* About portrait: tap to switch hoodie */
+(function(){const b=document.querySelector('.pc-photo');if(!b)return;b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'Show the black hoodie photo':'Show the white hoodie photo')})})();
